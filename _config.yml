@@ -21,7 +21,7 @@
 title: Siebe Vanlommel
 email: hi@siebev.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Not much here yet. This website is under perpetual construction. Perhaps check back later.
+  This website is under perpetual construction. Come again.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://siebev.com" # the base hostname & protocol for your site, e.g. http://example.com
 github_username: siebevl

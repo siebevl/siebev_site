@@ -12,4 +12,4 @@ I used to teach exercise classes in the first and second years of the engineerin
 
 I obtained my PhD from Ghent University in 2026 under the supervision of [prof. dr. ir. Veronique Van Speybroeck](https://molmod.ugent.be/veronique-van-speybroeck) and [dr. ir. Eric Breynaert](https://orcid.org/0000-0003-3499-0455). The thesis is freely available [here](https://biblio.ugent.be/publication/01KWVD586MQX1P0WCC8MTP3TGX).
 
-I like guitarists, technology, cooking, birds, and any show starring Gordon Ramsay. Reach me about anything by dropping a message at siebe(at)siebev(dot)com.
+I like guitarists, technology, cooking, birds, and any show starring Gordon Ramsay. Reach me about anything by dropping a message at hi(at)siebev(dot)com.
